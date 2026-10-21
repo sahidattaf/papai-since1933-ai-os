@@ -2,7 +2,7 @@
   "name": "Papai since 1933",
   "type": "Rooftop Restaurant & Bar",
   "address": "Jan Noorduynweg 19-6, Willemstad, Curaçao",
-  "hours": "Wed–Sun, 3:00 PM – 11:00 PM",
+  "hours": "Wed–Thu 3:00 PM – 11:00 PM · Fri–Sat 3:00 PM – 12:00 AM · Sun 11:00 AM – 12:00 AM (Midnight) · Mon–Tue Closed",
   "phone": "+599 9 527-2247",
   "whatsapp": "https://wa.me/59995272247",
   "features": [
@@ -14,28 +14,38 @@
   "weekly_events": [
     {
       "day": "Wednesday",
-      "name": "Pasta Special",
-      "description": "Pasta special with a free glass of wine"
+      "name": "Pasta Élevé",
+      "hours": "3:00 PM – 11:00 PM",
+      "music": "Jazz music",
+      "description": "Any pasta dish for XCG 35, including a free glass of wine"
     },
     {
       "day": "Thursday",
-      "name": "Prime Ribs Night",
-      "description": "Prime Ribs with free soft drink and R&B music"
+      "name": "Papai's Pork Prime",
+      "hours": "3:00 PM – 11:00 PM",
+      "music": "R&B music",
+      "description": "Spareribs & fries for XCG 30, served with a free soft drink"
     },
     {
       "day": "Friday",
-      "name": "Burger Experience & Salsa Night",
-      "description": "Burger experience with cocktail specials (6–7 PM) and Salsa Night"
+      "name": "Happy Hour Burger Experience",
+      "hours": "3:00 PM – 12:00 AM",
+      "music": "Salsa night",
+      "description": "Juicy burger for XCG 25; all cocktails XCG 15 from 6:00 to 7:00 PM"
     },
     {
       "day": "Saturday",
-      "name": "Cheers & Bites",
-      "description": "Tapas-style bites and drinks"
+      "name": "Cheers & Bites Saturday",
+      "hours": "3:00 PM – 12:00 AM",
+      "music": "Live DJ",
+      "description": "Wine for XCG 9 or beer for XCG 6 during Happy Hour, 5:00 to 7:00 PM"
     },
     {
       "day": "Sunday",
-      "name": "Soup Sunday & Kuminda Krioyo",
-      "description": "Family-oriented local dining with soup and kuminda krioyo"
+      "name": "Sòpi Papai",
+      "hours": "11:00 AM – 12:00 AM (Midnight)",
+      "music": "Live DJ",
+      "description": "Freshly prepared soup with lemon, pepper and freshly baked bread; all cocktails XCG 15 from 6:00 to 7:00 PM"
     }
   ],
   "menu": {
@@ -46,7 +56,7 @@
       {
         "group": "Weekly Specials",
         "name": "Wednesday — Pasta Élevé",
-        "note": "03:00 – 11:00 pm • Jazz music",
+        "note": "3:00 PM – 11:00 PM • Jazz music",
         "items": [
           {
             "name": "Any pasta dish",
@@ -58,7 +68,7 @@
       {
         "group": "Weekly Specials",
         "name": "Thursday — Papai's Pork Prime",
-        "note": "03:00 – 11:00 pm • R & B music, good vibes only",
+        "note": "3:00 PM – 11:00 PM • R&B music, good vibes only",
         "items": [
           {
             "name": "Spareribs & fries",
@@ -70,7 +80,7 @@
       {
         "group": "Weekly Specials",
         "name": "Friday — Happy Hour Burger Experience",
-        "note": "03:00 – 12:00 am • Salsa night",
+        "note": "3:00 PM – 12:00 AM • Salsa night",
         "items": [
           {
             "name": "Burger",
@@ -87,7 +97,7 @@
       {
         "group": "Weekly Specials",
         "name": "Saturday — Cheers & Bites Saturday",
-        "note": "03:00 – 12:00 am • Good vibes & live DJ",
+        "note": "3:00 PM – 12:00 AM • Good vibes & live DJ",
         "items": [
           {
             "name": "Wine",
@@ -104,7 +114,7 @@
       {
         "group": "Weekly Specials",
         "name": "Sunday — Sòpi Papai",
-        "note": "11:00 – 12:00 am • Good vibes & live DJ",
+        "note": "11:00 AM – 12:00 AM (Midnight) • Good vibes & live DJ",
         "items": [
           {
             "name": "Sòpi Papai",
@@ -544,5 +554,23 @@
         ]
       }
     ]
-  }
+  },
+  "hours_by_day": [
+    {
+      "days": "Wednesday – Thursday",
+      "hours": "3:00 PM – 11:00 PM"
+    },
+    {
+      "days": "Friday – Saturday",
+      "hours": "3:00 PM – 12:00 AM"
+    },
+    {
+      "days": "Sunday",
+      "hours": "11:00 AM – 12:00 AM (Midnight)"
+    },
+    {
+      "days": "Monday – Tuesday",
+      "hours": "Closed"
+    }
+  ]
 }

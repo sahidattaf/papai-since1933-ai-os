@@ -17,7 +17,7 @@ export default function HomePage() {
         <div className="pill">Since 1933 • Willemstad, Curaçao</div>
         <h1 className="accent legacy-title">{info.name}</h1>
         <p className="legacy-lead">{info.type} — Willemstad, Curaçao</p>
-        <p className="muted legacy-copy">Open {info.hours}.</p>
+        <p className="muted legacy-copy">Open Wednesday to Sunday • Closed Monday &amp; Tuesday</p>
         <ul className="feature-chips" aria-label="Highlights">
           {info.features.map((feature) => (
             <li key={feature}>{feature}</li>
@@ -38,6 +38,7 @@ export default function HomePage() {
             <article key={event.day} className="event-card">
               <div className="event-day">{event.day}</div>
               <h3>{event.name}</h3>
+              <p className="event-meta">{event.hours} • {event.music}</p>
               <p className="muted">{event.description}</p>
             </article>
           ))}
@@ -60,7 +61,9 @@ export default function HomePage() {
         <div className="section-title" id="contact-title">Visit Papai</div>
         <ul className="stat-list">
           <li><span>Address</span><strong>{info.address}</strong></li>
-          <li><span>Hours</span><strong>{info.hours}</strong></li>
+          {info.hours_by_day.map((slot) => (
+            <li key={slot.days}><span>{slot.days}</span><strong>{slot.hours}</strong></li>
+          ))}
           <li>
             <span>Phone / WhatsApp</span>
             <strong><a href={info.whatsapp} target="_blank" rel="noopener noreferrer">{info.phone}</a></strong>

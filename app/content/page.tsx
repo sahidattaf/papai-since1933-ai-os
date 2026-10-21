@@ -11,7 +11,7 @@ export default function ContentPage() {
     <div>
       <section className="card">
         <h1 className="accent">Content Planner</h1>
-        <p className="muted">Plan posts for each weekly event at Papai ({info.hours}).</p>
+        <p className="muted">Plan posts for each weekly event at Papai (Wednesday to Sunday).</p>
       </section>
 
       <section>

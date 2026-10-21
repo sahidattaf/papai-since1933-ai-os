@@ -16,19 +16,21 @@ Digital operating system for Papai, a rooftop restaurant and bar in Curaçao sin
 | --- | --- |
 | **Type** | Rooftop Restaurant & Bar |
 | **Address** | Jan Noorduynweg 19-6, Willemstad, Curaçao |
-| **Hours** | Wed–Sun, 3:00 PM – 11:00 PM |
+| **Hours** | Wed–Thu 3:00 PM – 11:00 PM · Fri–Sat 3:00 PM – 12:00 AM · Sun 11:00 AM – 12:00 AM (Midnight) · Mon–Tue closed |
 | **Reservations** | +599 9 527-2247 ([WhatsApp](https://wa.me/59995272247)) |
 | **Instagram** | [@papaisince1933](https://www.instagram.com/papaisince1933/) |
 
 ### This week at Papai
 
-| Day | Event |
-| --- | --- |
-| Wednesday | Pasta Special — pasta special with a free glass of wine |
-| Thursday | Prime Ribs Night — prime ribs with free soft drink and R&B music |
-| Friday | Burger Experience & Salsa Night — cocktail specials 6–7 PM |
-| Saturday | Cheers & Bites — tapas-style bites and drinks |
-| Sunday | Soup Sunday & Kuminda Krioyo — family-oriented local dining |
+| Day | Event | Hours | Music |
+| --- | --- | --- | --- |
+| Wednesday | Pasta Élevé — any pasta dish XCG 35, including a free glass of wine | 3:00 PM – 11:00 PM | Jazz |
+| Thursday | Papai's Pork Prime — spareribs & fries XCG 30, with a free soft drink | 3:00 PM – 11:00 PM | R&B |
+| Friday | Happy Hour Burger Experience — burger XCG 25; cocktails XCG 15 (6–7 PM) | 3:00 PM – 12:00 AM | Salsa night |
+| Saturday | Cheers & Bites Saturday — wine XCG 9 or beer XCG 6 (Happy Hour 5–7 PM) | 3:00 PM – 12:00 AM | Live DJ |
+| Sunday | Sòpi Papai — fresh soup with lemon, pepper and bread; cocktails XCG 15 (6–7 PM) | 11:00 AM – 12:00 AM (Midnight) | Live DJ |
+
+Source: Papai's "Weekly Cap" post on Instagram. Prices are in XCG.
 
 All restaurant details live in [`data/papai-info.json`](data/papai-info.json). Edit that file and every page updates.
 

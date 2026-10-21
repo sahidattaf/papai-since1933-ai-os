@@ -16,7 +16,7 @@ export default function DashboardPage() {
           <h2>This week</h2>
           <ul className="stat-list">
             {info.weekly_events.map((event) => (
-              <li key={event.day}><span>{event.day}</span><strong>{event.name}</strong></li>
+              <li key={event.day}><span>{event.day}</span><strong>{event.name} • {event.hours}</strong></li>
             ))}
           </ul>
         </div>

@@ -52,7 +52,9 @@ export default function MenuPage() {
       ))}
 
       <section className="card">
-        <p className="muted" style={{ marginTop: 0 }}>Source: {info.menu.source}</p>
+        <p className="muted" style={{ marginTop: 0 }}><em>All prices are in XCG (Curaçao Guilder).</em></p>
+        <p className="muted"><em>Some items on the physical menu board are not listed here. Please ask your server for the full selection.</em></p>
+        <p className="muted">Source: {info.menu.source}</p>
         <p style={{ margin: 0 }}>
           Reservations and questions:{' '}
           <a className="accent" href={info.whatsapp} target="_blank" rel="noopener noreferrer">
