@@ -42,7 +42,7 @@ export type ApplicantRecord = {
 const STORAGE_KEYS = {
   reservations: 'papai:reservations',
   reviews: 'papai:reviews',
-  content: 'papai:content-planner',
+  content: 'papai:content-planner:v2',
   applicants: 'papai:applicants',
 } as const;
 

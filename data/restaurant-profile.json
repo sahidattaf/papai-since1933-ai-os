@@ -1,16 +1,16 @@
 {
-  "restaurant_name": "Papai Since 1933",
+  "restaurant_name": "Papai since 1933",
   "instagram": "@papaisince1933",
-  "location": "Jan Noorduynweg #19-6, Willemstad, Curaçao",
-  "opening_hours": "Daily 11am–12am",
-  "reservation_phone": "+5999 527 2247",
+  "location": "Jan Noorduynweg 19-6, Willemstad, Curaçao",
+  "opening_hours": "Wed–Sun, 3:00 PM – 11:00 PM",
+  "reservation_phone": "+599 9 527-2247",
   "status": {
     "posts": 28,
     "followers": 156,
     "following": 15
   },
   "signals": [
-    "Open daily",
+    "Open Wed–Sun",
     "Reservations active",
     "Hiring",
     "New/growing Instagram account"

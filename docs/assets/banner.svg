@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Papai Since 1933 — AI OS">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Papai since 1933 — AI OS">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1a1208"/>
@@ -7,7 +7,7 @@
   </defs>
   <rect width="1200" height="300" fill="url(#bg)"/>
   <rect x="0" y="292" width="1200" height="8" fill="#f29a2e"/>
-  <text x="80" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#f29a2e">Papai Since 1933</text>
-  <text x="82" y="200" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#f8ebd8">Restaurant AI OS · Curaçao</text>
+  <text x="80" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#f29a2e">Papai since 1933</text>
+  <text x="82" y="200" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#f8ebd8">Rooftop Restaurant &amp; Bar · Willemstad, Curaçao</text>
   <text x="82" y="244" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#b9a584">Website · WhatsApp reservations · Dashboard · Content · Team intake · Reviews</text>
 </svg>

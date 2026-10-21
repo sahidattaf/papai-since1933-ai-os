@@ -1,8 +1,8 @@
 export function ReviewDashboard() {
   return (
     <section>
-      <h2>Review Dashboard</h2>
-      <p>Monitor public reviews, private feedback, and weekly sentiment.</p>
+      <h2>Reviews</h2>
+      <p>Coming soon — connected to Instagram.</p>
     </section>
   );
 }

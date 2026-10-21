@@ -1,37 +1,48 @@
-import { ContentCalendar } from '../components/ContentCalendar';
 import { ReservationPanel } from '../components/ReservationPanel';
+import { ContentCalendar } from '../components/ContentCalendar';
 import { TeamPanel } from '../components/TeamPanel';
 import { ReviewDashboard } from '../components/ReviewDashboard';
-import data from '../data/restaurant-profile.json';
+import profile from '../data/restaurant-profile.json';
 import info from '../data/papai-info.json';
-import calendar from '../data/content-calendar.json';
-import { buildWhatsAppLink } from '../lib/whatsapp';
 
-const GALLERY_SLOTS = ['Dining room', 'Signature dish', 'Kitchen', 'Family history', 'Team', 'Events'];
+const GALLERY_SLOTS = ['Rooftop at sunset', 'Signature dish', 'Bar', 'Live DJ night', 'Kuminda Krioyo', 'Sports night'];
 
-const yearsOfService = new Date().getFullYear() - info.founded;
+const instagramHandle = profile.instagram;
+const instagramUrl = `https://www.instagram.com/${instagramHandle.replace(/^@/, '')}/`;
 
 export default function HomePage() {
-  const whatsappLink = buildWhatsAppLink(info.phone, info.whatsapp_message);
-
   return (
     <div className="page-inner">
-      <header className="page-hero card legacy-hero">
-        <div className="pill">Since {info.founded} • Curaçao</div>
+      <header className="page-hero card legacy-hero rooftop-hero">
+        <div className="pill">Since 1933 • Willemstad, Curaçao</div>
         <h1 className="accent legacy-title">{info.name}</h1>
-        <p className="legacy-lead">
-          {yearsOfService} years of family, heritage and local cooking in Curaçao.
-        </p>
-        <p className="muted legacy-copy">
-          A table at Papai is part of a story that started in {info.founded}. Reserve yours in a few seconds on WhatsApp.
-        </p>
+        <p className="legacy-lead">{info.type} — Willemstad, Curaçao</p>
+        <p className="muted legacy-copy">Open {info.hours}.</p>
+        <ul className="feature-chips" aria-label="Highlights">
+          {info.features.map((feature) => (
+            <li key={feature}>{feature}</li>
+          ))}
+        </ul>
         <div className="cta-row">
-          <a className="button button--primary" href={whatsappLink} target="_blank" rel="noopener noreferrer">
+          <a className="button button--primary" href={info.whatsapp} target="_blank" rel="noopener noreferrer">
             Reserve via WhatsApp
           </a>
-          <a className="button button--secondary" href="#contact">Contact &amp; hours</a>
+          <a className="button button--secondary" href="#this-week">This week at Papai</a>
         </div>
       </header>
+
+      <section className="card" id="this-week" aria-labelledby="this-week-title">
+        <div className="section-title" id="this-week-title">This Week at Papai</div>
+        <div className="event-grid">
+          {info.weekly_events.map((event) => (
+            <article key={event.day} className="event-card">
+              <div className="event-day">{event.day}</div>
+              <h3>{event.name}</h3>
+              <p className="muted">{event.description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
 
       <section className="card" aria-labelledby="gallery-title">
         <div className="section-title" id="gallery-title">Gallery</div>
@@ -45,46 +56,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="card" id="contact" aria-labelledby="contact-title">
-        <div className="section-title" id="contact-title">Contact</div>
+      <footer className="card site-footer" id="contact" aria-labelledby="contact-title">
+        <div className="section-title" id="contact-title">Visit Papai</div>
         <ul className="stat-list">
           <li><span>Address</span><strong>{info.address}</strong></li>
-          <li><span>Phone / WhatsApp</span><strong>{info.phone}</strong></li>
           <li><span>Hours</span><strong>{info.hours}</strong></li>
-          <li><span>Menu highlights</span><strong>{info.menu_highlights}</strong></li>
+          <li>
+            <span>Phone / WhatsApp</span>
+            <strong><a href={info.whatsapp} target="_blank" rel="noopener noreferrer">{info.phone}</a></strong>
+          </li>
+          <li>
+            <span>Instagram</span>
+            <strong><a href={instagramUrl} target="_blank" rel="noopener noreferrer">{instagramHandle}</a></strong>
+          </li>
         </ul>
-        {info.status === 'placeholder' && (
-          <p className="muted placeholder-note">Details shown are placeholders pending confirmation by Papai.</p>
-        )}
-      </section>
+      </footer>
 
       <h2 className="section-heading">Operations preview</h2>
-
-      <section className="grid">
-        <div className="card">
-          <div className="section-title">Profile</div>
-          <h2 style={{ marginTop: 0 }}>{data.restaurant_name}</h2>
-          <p className="muted" style={{ margin: 0 }}>{data.instagram}</p>
-        </div>
-
-        <div className="card">
-          <div className="section-title">Social snapshot</div>
-          <ul className="stat-list">
-            <li><span>Posts</span><strong>{data.status.posts}</strong></li>
-            <li><span>Followers</span><strong>{data.status.followers}</strong></li>
-            <li><span>Signals</span><strong>{data.signals.join(', ')}</strong></li>
-          </ul>
-        </div>
-
-        <div className="card">
-          <div className="section-title">Content rhythm</div>
-          <ul className="stat-list">
-            {Object.entries(calendar).map(([day, theme]) => (
-              <li key={day}><span>{day}</span><strong>{theme}</strong></li>
-            ))}
-          </ul>
-        </div>
-      </section>
 
       <section className="grid">
         <div className="card">

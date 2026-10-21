@@ -2,7 +2,7 @@ import './globals.css';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Papai Since 1933 — AI OS',
+  title: 'Papai since 1933 — Rooftop Restaurant & Bar',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

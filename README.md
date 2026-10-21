@@ -1,53 +1,61 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Papai Since 1933 — Restaurant AI OS" width="100%" />
+  <img src="docs/assets/banner.svg" alt="Papai since 1933 — AI OS" width="100%" />
 </p>
 
-# Papai Since 1933 — Restaurant AI OS
+# Papai since 1933 — AI OS
 
-A website and restaurant operating system that helps Papai, serving Curaçao since 1933, take reservations, plan content, recruit staff and manage reviews.
+Digital operating system for Papai, a rooftop restaurant and bar in Curaçao since 1933. Includes reservation intake, content planner, and event schedule.
 
-**Live demo:** [papai-since1933-ai-os.vercel.app](https://papai-since1933-ai-os.vercel.app/)
-
-> **Status:** Demo / pre-launch. Restaurant details in `data/papai-info.json` are placeholders until Papai confirms them. Nothing in this demo is connected to Papai's live operations.
+**Live demo:** [papai-since1933-ai-os.vercel.app](https://papai-since1933-ai-os.vercel.app)
 
 ---
+
+## About Papai
+
+| | |
+| --- | --- |
+| **Type** | Rooftop Restaurant & Bar |
+| **Address** | Jan Noorduynweg 19-6, Willemstad, Curaçao |
+| **Hours** | Wed–Sun, 3:00 PM – 11:00 PM |
+| **Reservations** | +599 9 527-2247 ([WhatsApp](https://wa.me/59995272247)) |
+| **Instagram** | [@papaisince1933](https://www.instagram.com/papaisince1933/) |
+
+### This week at Papai
+
+| Day | Event |
+| --- | --- |
+| Wednesday | Pasta Special — pasta special with a free glass of wine |
+| Thursday | Prime Ribs Night — prime ribs with free soft drink and R&B music |
+| Friday | Burger Experience & Salsa Night — cocktail specials 6–7 PM |
+| Saturday | Cheers & Bites — tapas-style bites and drinks |
+| Sunday | Soup Sunday & Kuminda Krioyo — family-oriented local dining |
+
+All restaurant details live in [`data/papai-info.json`](data/papai-info.json). Edit that file and every page updates.
 
 ## Features
 
 | Module | Route | What it does |
 | --- | --- | --- |
-| Legacy homepage | `/` | Tells Papai's story since 1933, with a WhatsApp reservation button, photo gallery and contact details |
-| WhatsApp reservations | `/reservations` | WhatsApp-ready reservation intake with a staff confirmation workflow |
-| Staff dashboard | `/dashboard` | Overview of reservations, content, team intake, reviews and manager reporting |
-| Content planner | `/content` | Daily specials, Instagram posts, reel ideas and a weekly content rhythm |
-| Team intake | `/hiring` | Candidate pipeline for Papai restaurant roles |
-| Review management | `/reviews` | Review requests, private feedback and weekly reputation reporting |
-| Owner settings | `/settings` | Restaurant profile, integrations and automation settings |
+| Homepage | `/` | Rooftop hero, Reserve via WhatsApp button, "This Week at Papai" event schedule, gallery and contact footer |
+| Reservations | `/reservations` | Reservation intake form; each saved request can be sent to Papai's WhatsApp line with the details pre-filled |
+| Dashboard | `/dashboard` | Restaurant profile, this week's events and module status |
+| Content planner | `/content` | One card per weekly event with caption drafts and Draft / Scheduled / Published status |
+| Team intake | `/hiring` | Candidate pipeline for restaurant roles |
+| Reviews | `/reviews` | Review capture and follow-up prompts; Instagram connection coming soon |
+| Settings | `/settings` | Restaurant profile and integration status |
 
-All modules work without any external service. Data is saved in the browser (`localStorage`) unless Supabase is configured.
+All modules run without any external service. Data is saved in the browser (`localStorage`) unless Supabase is configured.
 
 ## Tech stack
 
-- [Next.js](https://nextjs.org/) (App Router) + React
+- [Next.js](https://nextjs.org/) (App Router) and React
 - TypeScript
-- Plain CSS design tokens (`app/globals.css`) with Tailwind CSS available
-- [Supabase](https://supabase.com/) (optional persistence, schema in `supabase/`)
-- WhatsApp click-to-chat links (`lib/whatsapp.ts`), ready for the WhatsApp Business API
-- Deployed on [Vercel](https://vercel.com/)
+- CSS design tokens in `app/globals.css` (Tailwind CSS is installed as a dev dependency)
+- [Supabase](https://supabase.com/), optional, for shared persistence (schema in `supabase/`)
+- WhatsApp click-to-chat links (`lib/whatsapp.ts`)
+- Hosted on [Vercel](https://vercel.com/)
 
-## Project structure
-
-```text
-app/          Pages (homepage, dashboard, reservations, content, hiring, reviews, settings)
-components/   UI components for each module
-data/         JSON data: restaurant info (placeholders), content calendar, hiring roles, FAQ
-lib/          WhatsApp links, Supabase client, localStorage/Supabase persistence
-supabase/     Database schema and seed data
-docs/         Workflow, deployment and client documentation
-scripts/      Data validation (npm run test)
-```
-
-## Setup
+## Local setup
 
 Requirements: Node.js 20 or newer and npm.
 
@@ -67,37 +75,21 @@ npm run build   # production build
 npm start       # serve the production build
 ```
 
-### Restaurant details
-
-Edit `data/papai-info.json` to update the name, address, phone/WhatsApp number, hours and menu highlights shown on the homepage. Replace every `(to be confirmed)` value, and the demo phone number, with details confirmed by Papai before launch.
-
 ### Optional: Supabase
 
-The app runs fully without Supabase. To enable shared persistence, create a Supabase project, run the schema in `supabase/`, and set:
+To enable shared persistence, create a Supabase project, run `supabase/schema.sql`, and set:
 
 ```bash
 NEXT_PUBLIC_SUPABASE_URL=your-project-url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 ```
 
-When these are missing, `lib/persistence.ts` falls back to `localStorage` automatically.
+Without these values, `lib/persistence.ts` falls back to `localStorage`.
 
 ## Deployment
 
-The project deploys to Vercel. Every push to `main` triggers a production build when the GitHub integration is connected. Manual deploy:
+Production deploys to Vercel from the `main` branch. Full guide: [docs/deployment.md](docs/deployment.md).
 
-```bash
-npm i -g vercel
-vercel --prod
-```
+## Contact
 
-Full guide: [docs/deployment.md](docs/deployment.md)
-
-## Demo
-
-- Homepage: <https://papai-since1933-ai-os.vercel.app/>
-- Staff dashboard: <https://papai-since1933-ai-os.vercel.app/dashboard>
-
----
-
-Built by **GPT Innovation by Attaf** for Papai Since 1933.
+**Coach Sahid Attaf** — GPT Innovation by Attaf

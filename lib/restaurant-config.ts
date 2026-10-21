@@ -1,7 +1,10 @@
+import info from "../data/papai-info.json";
+
 export const restaurantConfig = {
-  name: "Papai Since 1933",
+  name: info.name,
   instagram: "@papaisince1933",
-  location: "Jan Noorduynweg #19-6, Willemstad, Curaçao",
-  openingHours: "Daily 11am–12am",
-  reservationPhone: "+5999 527 2247",
+  location: info.address,
+  openingHours: info.hours,
+  reservationPhone: info.phone,
+  whatsappUrl: info.whatsapp,
 };

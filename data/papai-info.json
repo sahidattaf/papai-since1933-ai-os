@@ -1,12 +1,41 @@
 {
-  "status": "placeholder",
-  "note": "Every value marked (to be confirmed) must be confirmed by Papai before public launch.",
-  "name": "Papai Since 1933",
-  "founded": 1933,
-  "address": "(to be confirmed)",
-  "phone": "+5999 523 0683",
-  "phone_note": "Demo contact for the GPT Innovation by Attaf presentation. Replace with Papai's confirmed reservation line before launch.",
-  "hours": "(to be confirmed)",
-  "menu_highlights": "(to be confirmed)",
-  "whatsapp_message": "Bon dia Papai! I would like to reserve a table."
+  "name": "Papai since 1933",
+  "type": "Rooftop Restaurant & Bar",
+  "address": "Jan Noorduynweg 19-6, Willemstad, Curaçao",
+  "hours": "Wed–Sun, 3:00 PM – 11:00 PM",
+  "phone": "+599 9 527-2247",
+  "whatsapp": "https://wa.me/59995272247",
+  "features": [
+    "Outdoor rooftop seating",
+    "Live DJs",
+    "Sports broadcasts",
+    "Kuminda Krioyo (local cuisine)"
+  ],
+  "weekly_events": [
+    {
+      "day": "Wednesday",
+      "name": "Pasta Special",
+      "description": "Pasta special with a free glass of wine"
+    },
+    {
+      "day": "Thursday",
+      "name": "Prime Ribs Night",
+      "description": "Prime Ribs with free soft drink and R&B music"
+    },
+    {
+      "day": "Friday",
+      "name": "Burger Experience & Salsa Night",
+      "description": "Burger experience with cocktail specials (6–7 PM) and Salsa Night"
+    },
+    {
+      "day": "Saturday",
+      "name": "Cheers & Bites",
+      "description": "Tapas-style bites and drinks"
+    },
+    {
+      "day": "Sunday",
+      "name": "Soup Sunday & Kuminda Krioyo",
+      "description": "Family-oriented local dining with soup and kuminda krioyo"
+    }
+  ]
 }
