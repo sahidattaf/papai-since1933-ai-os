@@ -39,69 +39,507 @@
     }
   ],
   "menu": {
-    "status": "Sample structure — final menu and prices to be confirmed with Papai",
+    "week_of": "2026-10-21",
+    "status": "Real Weekly Menu",
+    "source": "Instagram @papaisince1933: 'MENU October 9' story boards (Papai Kitchen, Papai, Papai Cocktails) and the 'Weekly Cap' post. Board prices are printed without a currency symbol and are shown here in XCG.",
     "sections": [
       {
-        "name": "Kuminda Krioyo",
-        "description": "Local Curaçao dishes — Sunday family dining",
+        "group": "Weekly Specials",
+        "name": "Wednesday — Pasta Élevé",
+        "note": "03:00 – 11:00 pm • Jazz music",
         "items": [
           {
-            "name": "Soup Sunday selection",
-            "price": "Market price"
+            "name": "Any pasta dish",
+            "description": "Including a free glass of wine",
+            "price": "XCG 35"
+          }
+        ]
+      },
+      {
+        "group": "Weekly Specials",
+        "name": "Thursday — Papai's Pork Prime",
+        "note": "03:00 – 11:00 pm • R & B music, good vibes only",
+        "items": [
+          {
+            "name": "Spareribs & fries",
+            "description": "Served with a free soft drink",
+            "price": "XCG 30"
+          }
+        ]
+      },
+      {
+        "group": "Weekly Specials",
+        "name": "Friday — Happy Hour Burger Experience",
+        "note": "03:00 – 12:00 am • Salsa night",
+        "items": [
+          {
+            "name": "Burger",
+            "description": "A mouthwatering, juicy burger",
+            "price": "XCG 25"
           },
           {
-            "name": "Local krioyo plate",
-            "price": "Market price"
+            "name": "All cocktails",
+            "description": "From 6:00 PM to 7:00 PM",
+            "price": "XCG 15"
           }
         ]
       },
       {
-        "name": "Seafood",
-        "description": "Fresh seafood",
+        "group": "Weekly Specials",
+        "name": "Saturday — Cheers & Bites Saturday",
+        "note": "03:00 – 12:00 am • Good vibes & live DJ",
         "items": [
           {
-            "name": "Catch of the day",
-            "price": "Market price"
+            "name": "Wine",
+            "description": "During Happy Hour, from 5:00 PM to 7:00 PM",
+            "price": "XCG 9"
+          },
+          {
+            "name": "Beer",
+            "description": "During Happy Hour, from 5:00 PM to 7:00 PM",
+            "price": "XCG 6"
           }
         ]
       },
       {
-        "name": "Pasta",
-        "description": "Wednesday Pasta Special — includes a free glass of wine",
+        "group": "Weekly Specials",
+        "name": "Sunday — Sòpi Papai",
+        "note": "11:00 – 12:00 am • Good vibes & live DJ",
         "items": [
           {
-            "name": "Weekly pasta special",
-            "price": "Ask your server"
+            "name": "Sòpi Papai",
+            "description": "Freshly prepared soup served with lemon, pepper, and freshly baked bread",
+            "price": "Price not listed"
+          },
+          {
+            "name": "All cocktails",
+            "description": "From 6:00 PM to 7:00 PM",
+            "price": "XCG 15"
           }
         ]
       },
       {
-        "name": "Burgers",
-        "description": "Friday Burger Experience with cocktail specials (6–7 PM)",
+        "group": "Papai Kitchen",
+        "name": "Signature Grill",
+        "note": "",
         "items": [
           {
-            "name": "House burger",
-            "price": "Ask your server"
+            "name": "Chicken",
+            "description": "Fillet, Wings, Whole leg",
+            "price": "XCG 35"
+          },
+          {
+            "name": "Chorizo",
+            "description": "",
+            "price": "XCG 35"
+          },
+          {
+            "name": "Tenderloin",
+            "description": "",
+            "price": "XCG 45"
+          },
+          {
+            "name": "Ribeye",
+            "description": "",
+            "price": "XCG 55"
+          },
+          {
+            "name": "Ribs",
+            "description": "",
+            "price": "XCG 35"
+          },
+          {
+            "name": "Shrimp",
+            "description": "",
+            "price": "XCG 45"
           }
         ]
       },
       {
-        "name": "Prime Ribs",
-        "description": "Thursday Prime Ribs Night — includes a free soft drink and R&B music",
+        "group": "Papai Kitchen",
+        "name": "Burger",
+        "note": "",
         "items": [
           {
-            "name": "Prime ribs plate",
-            "price": "Ask your server"
+            "name": "Chicken Burger",
+            "description": "",
+            "price": "XCG 29"
+          },
+          {
+            "name": "Meat Burger",
+            "description": "",
+            "price": "XCG 29"
+          },
+          {
+            "name": "Cheese Burger",
+            "description": "",
+            "price": "XCG 29"
+          },
+          {
+            "name": "Shrimp Burger",
+            "description": "",
+            "price": "XCG 30"
           }
         ]
       },
       {
+        "group": "Papai Kitchen",
+        "name": "Pasta Alfredo",
+        "note": "",
+        "items": [
+          {
+            "name": "Chicken",
+            "description": "",
+            "price": "XCG 35"
+          },
+          {
+            "name": "Tenderloin",
+            "description": "",
+            "price": "XCG 35"
+          },
+          {
+            "name": "Ribeye",
+            "description": "",
+            "price": "XCG 55"
+          },
+          {
+            "name": "Shrimp",
+            "description": "",
+            "price": "XCG 45"
+          },
+          {
+            "name": "Salomon",
+            "description": "",
+            "price": "XCG 45"
+          },
+          {
+            "name": "Veggie",
+            "description": "",
+            "price": "XCG 35"
+          }
+        ]
+      },
+      {
+        "group": "Papai Kitchen",
+        "name": "Sides",
+        "note": "",
+        "items": [
+          {
+            "name": "Salad",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "Fries",
+            "description": "",
+            "price": "XCG 8"
+          },
+          {
+            "name": "Add Bacon",
+            "description": "",
+            "price": "+XCG 5"
+          },
+          {
+            "name": "Add Cheese",
+            "description": "",
+            "price": "+XCG 2"
+          },
+          {
+            "name": "Add Egg",
+            "description": "",
+            "price": "+XCG 2"
+          }
+        ]
+      },
+      {
+        "group": "Papai Kitchen",
         "name": "Desserts",
-        "description": "Daily desserts",
+        "note": "",
         "items": [
           {
-            "name": "Dessert of the day",
-            "price": "Ask your server"
+            "name": "Quesillo",
+            "description": "",
+            "price": "XCG 15"
+          },
+          {
+            "name": "Brownie",
+            "description": "",
+            "price": "XCG 15"
+          },
+          {
+            "name": "Banana Bread",
+            "description": "",
+            "price": "XCG 13.50"
+          }
+        ]
+      },
+      {
+        "group": "Papai Kitchen",
+        "name": "Bites",
+        "note": "",
+        "items": [
+          {
+            "name": "Edamame Beans",
+            "description": "",
+            "price": "XCG 10"
+          },
+          {
+            "name": "Mozarella Balls",
+            "description": "",
+            "price": "XCG 15"
+          },
+          {
+            "name": "Fries",
+            "description": "",
+            "price": "XCG 8"
+          },
+          {
+            "name": "Tempura Shrimps",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Bitterball",
+            "description": "",
+            "price": "XCG 15"
+          },
+          {
+            "name": "Mozzarella Sticks",
+            "description": "",
+            "price": "XCG 15"
+          },
+          {
+            "name": "Chicken Wings",
+            "description": "",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Signature Cocktails",
+        "note": "",
+        "items": [
+          {
+            "name": "Hala Pega",
+            "description": "Hennessy, Vodka, Pineapple Juice, Grenadine.",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Nos Isla",
+            "description": "Vodka, Orange Juice, Blue Curaçao, Sprite.",
+            "price": "XCG 19"
+          },
+          {
+            "name": "Taste the Rainbow",
+            "description": "Blue Curaçao, Pineapple Juice, White Rum, Grenadine.",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Sparkling Blue",
+            "description": "Blue Curaçao, Limoncello, Pineapple Juice, Prosecco.",
+            "price": "XCG 19"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Classic Cocktails",
+        "note": "More classic cocktails are listed on Papai's board — ask your server.",
+        "items": [
+          {
+            "name": "Flavored Mojitos",
+            "description": "Classic, Mango, Passion Fruit etc.",
+            "price": "XCG 17.50"
+          },
+          {
+            "name": "Blue Lagoon",
+            "description": "Blue Curaçao, Tripple Sec, Vodka, Lime, Sprite.",
+            "price": "XCG 19"
+          },
+          {
+            "name": "Tequila Sunrise",
+            "description": "Tequila, Tripple Sec, Orange Juice, Grenadine.",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Mixed Drinks",
+        "note": "",
+        "items": [
+          {
+            "name": "Old Par",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Black",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Hennessy",
+            "description": "",
+            "price": "XCG 19"
+          },
+          {
+            "name": "Buchanan's",
+            "description": "",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Beer",
+        "note": "",
+        "items": [
+          {
+            "name": "Polar",
+            "description": "",
+            "price": "XCG 8"
+          },
+          {
+            "name": "Heineken",
+            "description": "",
+            "price": "XCG 8"
+          },
+          {
+            "name": "Amstel Bright",
+            "description": "",
+            "price": "XCG 9"
+          },
+          {
+            "name": "Corona",
+            "description": "",
+            "price": "XCG 8"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Soda",
+        "note": "",
+        "items": [
+          {
+            "name": "Water",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "Coca-Cola",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "Coca-Cola Zero",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "Sprite",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "GingerAle",
+            "description": "",
+            "price": "XCG 5"
+          },
+          {
+            "name": "Iced Tea",
+            "description": "Lemon-Peach",
+            "price": "XCG 5"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Wines",
+        "note": "More wines are listed on Papai's board — ask your server.",
+        "items": [
+          {
+            "name": "Pink Moscato",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "White Zinfandel",
+            "description": "",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Red Wines",
+        "note": "",
+        "items": [
+          {
+            "name": "Malbec",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Merlot",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Cabirnette Sauvignon",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Sweet Red",
+            "description": "",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "White Wines",
+        "note": "",
+        "items": [
+          {
+            "name": "Pinot Grigio",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Sauvignon Blanc",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Chardonnay",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Sweet White",
+            "description": "",
+            "price": "XCG 18"
+          },
+          {
+            "name": "Pinot Noir",
+            "description": "",
+            "price": "XCG 18"
+          }
+        ]
+      },
+      {
+        "group": "Papai Cocktails & Drinks",
+        "name": "Champagne",
+        "note": "",
+        "items": [
+          {
+            "name": "Astoria",
+            "description": "",
+            "price": "XCG 18"
           }
         ]
       }

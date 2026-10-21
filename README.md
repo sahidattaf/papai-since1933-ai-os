@@ -36,12 +36,12 @@ All restaurant details live in [`data/papai-info.json`](data/papai-info.json). E
 
 | | Status |
 | --- | --- |
-| **Categories** | Verified: Kuminda Krioyo, Seafood, Pasta, Burgers, Prime Ribs, Desserts |
-| **Dishes** | Sample placeholders only (for example "Catch of the day"); final dishes to be confirmed by Papai |
-| **Prices** | Pending confirmation; shown as "Market price" or "Ask your server" |
-| **Weekly events** | Verified from public info |
+| **Source** | Papai's Instagram (@papaisince1933): "MENU October 9" story boards and the "Weekly Cap" post |
+| **Dishes and prices** | Transcribed as printed (72 items). Board prices have no currency symbol and are shown in XCG |
+| **Not included** | Classic cocktail and wine rows that were hidden in the screenshots |
+| **Weekly specials** | Wednesday to Sunday, from the Weekly Cap post |
 
-The `/menu` page shows a notice at the top until Papai's team confirms the final menu.
+Update the `menu` block in `data/papai-info.json` when Papai posts a new menu.
 
 ## Features
 
@@ -49,7 +49,7 @@ The `/menu` page shows a notice at the top until Papai's team confirms the final
 | --- | --- | --- |
 | Homepage | `/` | Rooftop hero, Reserve via WhatsApp button, "This Week at Papai" event schedule, gallery and contact footer |
 | Reservations | `/reservations` | Reservation intake form; each saved request can be sent to Papai's WhatsApp line with the details pre-filled |
-| Menu | `/menu` | Sample menu structure by category, with a visible notice that dishes and prices are pending confirmation |
+| Menu | `/menu` | Papai's weekly specials, kitchen, bites, cocktails and drinks with prices in XCG, taken from Papai's Instagram |
 | Dashboard | `/dashboard` | Restaurant profile, this week's events and module status |
 | Content planner | `/content` | One card per weekly event with caption drafts and Draft / Scheduled / Published status |
 | Team intake | `/hiring` | Candidate pipeline for restaurant roles |

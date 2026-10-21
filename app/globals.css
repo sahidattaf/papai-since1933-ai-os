@@ -479,3 +479,13 @@ a.button { text-decoration: none; }
   text-align: right;
   white-space: nowrap;
 }
+
+.menu-notice--week {
+  border-color: rgba(255, 179, 71, 0.7);
+  background: linear-gradient(90deg, rgba(242, 154, 46, 0.25), rgba(242, 154, 46, 0.08));
+  font-size: 1.1rem;
+}
+
+.menu-group { display: grid; gap: 12px; }
+.menu-item-text { display: grid; gap: 2px; min-width: 0; }
+.menu-item-text small { font-size: 0.82rem; }
