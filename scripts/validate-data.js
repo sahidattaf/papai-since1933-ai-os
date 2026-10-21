@@ -4,7 +4,8 @@ const dataFiles = [
   'data/restaurant-profile.json',
   'data/content-calendar.json',
   'data/hiring-roles.json',
-  'data/faq.json'
+  'data/faq.json',
+  'data/papai-info.json'
 ];
 
 for (const relativePath of dataFiles) {
