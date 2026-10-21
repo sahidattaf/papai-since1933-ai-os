@@ -433,3 +433,49 @@ a.button { text-decoration: none; }
 @media (min-width: 1200px) {
   .event-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
+
+/* Menu page */
+.menu-notice {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 179, 71, 0.55);
+  background: rgba(242, 154, 46, 0.14);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 760px) {
+  .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1200px) {
+  .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.menu-section { display: grid; gap: 8px; align-content: start; }
+.menu-section-title { margin: 0; color: var(--accent); font-size: 1.2rem; }
+.menu-section-description { margin: 0; }
+
+.menu-items { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; }
+
+.menu-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.menu-price {
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: right;
+  white-space: nowrap;
+}

@@ -37,5 +37,74 @@
       "name": "Soup Sunday & Kuminda Krioyo",
       "description": "Family-oriented local dining with soup and kuminda krioyo"
     }
-  ]
+  ],
+  "menu": {
+    "status": "Sample structure — final menu and prices to be confirmed with Papai",
+    "sections": [
+      {
+        "name": "Kuminda Krioyo",
+        "description": "Local Curaçao dishes — Sunday family dining",
+        "items": [
+          {
+            "name": "Soup Sunday selection",
+            "price": "Market price"
+          },
+          {
+            "name": "Local krioyo plate",
+            "price": "Market price"
+          }
+        ]
+      },
+      {
+        "name": "Seafood",
+        "description": "Fresh seafood",
+        "items": [
+          {
+            "name": "Catch of the day",
+            "price": "Market price"
+          }
+        ]
+      },
+      {
+        "name": "Pasta",
+        "description": "Wednesday Pasta Special — includes a free glass of wine",
+        "items": [
+          {
+            "name": "Weekly pasta special",
+            "price": "Ask your server"
+          }
+        ]
+      },
+      {
+        "name": "Burgers",
+        "description": "Friday Burger Experience with cocktail specials (6–7 PM)",
+        "items": [
+          {
+            "name": "House burger",
+            "price": "Ask your server"
+          }
+        ]
+      },
+      {
+        "name": "Prime Ribs",
+        "description": "Thursday Prime Ribs Night — includes a free soft drink and R&B music",
+        "items": [
+          {
+            "name": "Prime ribs plate",
+            "price": "Ask your server"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "description": "Daily desserts",
+        "items": [
+          {
+            "name": "Dessert of the day",
+            "price": "Ask your server"
+          }
+        ]
+      }
+    ]
+  }
 }

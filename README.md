@@ -32,12 +32,24 @@ Digital operating system for Papai, a rooftop restaurant and bar in Curaçao sin
 
 All restaurant details live in [`data/papai-info.json`](data/papai-info.json). Edit that file and every page updates.
 
+### Menu status
+
+| | Status |
+| --- | --- |
+| **Categories** | Verified: Kuminda Krioyo, Seafood, Pasta, Burgers, Prime Ribs, Desserts |
+| **Dishes** | Sample placeholders only (for example "Catch of the day"); final dishes to be confirmed by Papai |
+| **Prices** | Pending confirmation; shown as "Market price" or "Ask your server" |
+| **Weekly events** | Verified from public info |
+
+The `/menu` page shows a notice at the top until Papai's team confirms the final menu.
+
 ## Features
 
 | Module | Route | What it does |
 | --- | --- | --- |
 | Homepage | `/` | Rooftop hero, Reserve via WhatsApp button, "This Week at Papai" event schedule, gallery and contact footer |
 | Reservations | `/reservations` | Reservation intake form; each saved request can be sent to Papai's WhatsApp line with the details pre-filled |
+| Menu | `/menu` | Sample menu structure by category, with a visible notice that dishes and prices are pending confirmation |
 | Dashboard | `/dashboard` | Restaurant profile, this week's events and module status |
 | Content planner | `/content` | One card per weekly event with caption drafts and Draft / Scheduled / Published status |
 | Team intake | `/hiring` | Candidate pipeline for restaurant roles |
