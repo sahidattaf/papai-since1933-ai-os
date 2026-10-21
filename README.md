@@ -1,121 +1,103 @@
-# Papai Since 1933 AI OS
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Papai Since 1933 — Restaurant AI OS" width="100%" />
+</p>
 
-AI-powered restaurant command center for Papai Since 1933 in Willemstad, Curaçao.
+# Papai Since 1933 — Restaurant AI OS
 
-## Purpose
+A website and restaurant operating system that helps Papai, serving Curaçao since 1933, take reservations, plan content, recruit staff and manage reviews.
 
-This project helps Papai manage reservations, hiring, content planning, customer reviews, and restaurant operations using AI agents and automation workflows.
+**Live demo:** [papai-since1933-ai-os.vercel.app](https://papai-since1933-ai-os.vercel.app/)
 
-## Restaurant Profile
+> **Status:** Demo / pre-launch. Restaurant details in `data/papai-info.json` are placeholders until Papai confirms them. Nothing in this demo is connected to Papai's live operations.
 
-- Name: Papai Since 1933
-- Instagram: @papaisince1933
-- Location: Jan Noorduynweg #19-6, Willemstad, Curaçao
-- Hours: Open daily from 11am–12am
-- Reservations: +5999 527 2247
+---
 
-## Core Modules
+## Features
 
-- AI reservation assistant
-- WhatsApp booking workflow
-- Hiring funnel
-- Instagram content planner
-- Review request system
-- Manager weekly report
-- Hospitality OS agent integration
+| Module | Route | What it does |
+| --- | --- | --- |
+| Legacy homepage | `/` | Tells Papai's story since 1933, with a WhatsApp reservation button, photo gallery and contact details |
+| WhatsApp reservations | `/reservations` | WhatsApp-ready reservation intake with a staff confirmation workflow |
+| Staff dashboard | `/dashboard` | Overview of reservations, content, team intake, reviews and manager reporting |
+| Content planner | `/content` | Daily specials, Instagram posts, reel ideas and a weekly content rhythm |
+| Team intake | `/hiring` | Candidate pipeline for Papai restaurant roles |
+| Review management | `/reviews` | Review requests, private feedback and weekly reputation reporting |
+| Owner settings | `/settings` | Restaurant profile, integrations and automation settings |
 
-## Tech Stack
+All modules work without any external service. Data is saved in the browser (`localStorage`) unless Supabase is configured.
 
-- Next.js
+## Tech stack
+
+- [Next.js](https://nextjs.org/) (App Router) + React
 - TypeScript
-- Supabase
-- Tailwind CSS
-- WhatsApp Business API-ready structure
-- Claude Code-ready architecture
-- GitHub repository workflow
+- Plain CSS design tokens (`app/globals.css`) with Tailwind CSS available
+- [Supabase](https://supabase.com/) (optional persistence, schema in `supabase/`)
+- WhatsApp click-to-chat links (`lib/whatsapp.ts`), ready for the WhatsApp Business API
+- Deployed on [Vercel](https://vercel.com/)
 
-## Status
+## Project structure
 
-MVP planning and scaffold phase.
+```text
+app/          Pages (homepage, dashboard, reservations, content, hiring, reviews, settings)
+components/   UI components for each module
+data/         JSON data: restaurant info (placeholders), content calendar, hiring roles, FAQ
+lib/          WhatsApp links, Supabase client, localStorage/Supabase persistence
+supabase/     Database schema and seed data
+docs/         Workflow, deployment and client documentation
+scripts/      Data validation (npm run test)
+```
 
-## Local Setup
+## Setup
+
+Requirements: Node.js 20 or newer and npm.
 
 ```bash
+git clone https://github.com/sahidattaf/papai-since1933-ai-os.git
+cd papai-since1933-ai-os
 npm install
-cp .env.example .env.local
-npm run test
-npm run lint
-npm run build
+cp .env.example .env.local   # optional; no keys are needed for local use
+npm run dev                  # http://localhost:3000
 ```
 
-## How to run locally (development)
-
-1. Install dependencies:
+Other commands:
 
 ```bash
-npm install
+npm run test    # validate the JSON files in data/
+npm run build   # production build
+npm start       # serve the production build
 ```
 
-2. Optional: copy environment template (no real keys required for local dev):
+### Restaurant details
 
-```bash
-cp .env.example .env.local || true
-```
+Edit `data/papai-info.json` to update the name, address, phone/WhatsApp number, hours and menu highlights shown on the homepage. Replace every `(to be confirmed)` value, and the demo phone number, with details confirmed by Papai before launch.
 
-3. Run the dev server:
+### Optional: Supabase
 
-```bash
-npm run dev
-```
-
-4. Validate bundled data used by the dashboard:
-
-```bash
-npm run test
-```
-
-Notes:
-- The app includes a Supabase-ready client (`lib/supabase.ts`) but does not require real API keys to run locally. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` to enable live DB features.
-- The UI uses a simple black background with white text and a warm orange accent color defined in `app/globals.css`.
-
-## Supabase optional setup
-
-The app is designed to work without any real Supabase credentials.
-
-Required env vars when you want to enable live persistence:
+The app runs fully without Supabase. To enable shared persistence, create a Supabase project, run the schema in `supabase/`, and set:
 
 ```bash
 NEXT_PUBLIC_SUPABASE_URL=your-project-url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 ```
 
-When those values are present, the shared persistence layer in `lib/persistence.ts` will use Supabase create/read operations for reservations, reviews, content posts, and applicants.
+When these are missing, `lib/persistence.ts` falls back to `localStorage` automatically.
 
-When they are missing, the app automatically falls back to `localStorage`, so local development and demos continue to work without requiring any external services.
+## Deployment
 
-The fallback behavior is intentionally documented in the code comments inside `lib/persistence.ts` and `lib/supabase.ts` so the app can be enabled later without changing the UI flow.
-
-## Deployment (Vercel)
-
-Deploy the Papai AI OS dashboard to Vercel in minutes — no real Supabase credentials required.
-
-### Quick Start
+The project deploys to Vercel. Every push to `main` triggers a production build when the GitHub integration is connected. Manual deploy:
 
 ```bash
 npm i -g vercel
-vercel
+vercel --prod
 ```
 
-Or connect via GitHub for automatic deployments on every push.
+Full guide: [docs/deployment.md](docs/deployment.md)
 
-**See full Deployment Guide:** [docs/deployment.md](docs/deployment.md)
+## Demo
 
-Key features:
-- **Zero-config deployment:** Works with `npm run build` and `npm start`
-- **LocalStorage fallback:** All data persists locally if Supabase credentials are missing
-- **Optional Supabase:** Add env vars to enable server-side persistence later
-- **Continuous deployment:** Every push to `main` auto-deploys to Vercel
+- Homepage: <https://papai-since1933-ai-os.vercel.app/>
+- Staff dashboard: <https://papai-since1933-ai-os.vercel.app/dashboard>
 
-## Strategy
+---
 
-This repo is designed as a standalone Papai client implementation and as a reusable Hospitality OS demo for Curaçao restaurants.
+Built by **GPT Innovation by Attaf** for Papai Since 1933.
